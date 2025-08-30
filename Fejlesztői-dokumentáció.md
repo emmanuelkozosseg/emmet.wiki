@@ -1,5 +1,3 @@
-# Fejlesztői dokumentáció
-
 ## Verziózás
 
 Az Emmet kételemű SemVer verziót használ `r` előtaggal (pl. `r1.0`), a következő konvenciókkal:
